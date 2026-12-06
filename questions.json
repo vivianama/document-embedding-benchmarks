@@ -1,0 +1,38 @@
+[
+  {
+    "id": 1,
+    "tipo": "dato puntual",
+    "pregunta": "¿Hasta cuándo puedo hacer el check-in antes de la salida?",
+    "frase": "cierra estrictamente 45 minutos antes de la partida"
+  },
+  {
+    "id": 2,
+    "tipo": "dato puntual",
+    "pregunta": "¿Qué empresa opera la casa de cambio a bordo?",
+    "frase": "Cambilex S.A."
+  },
+  {
+    "id": 3,
+    "tipo": "regla",
+    "pregunta": "¿La bicicleta tiene que ir desarmada en el bus?",
+    "frase": "completamente desarmadas y debidamente embaladas"
+  },
+  {
+    "id": 4,
+    "tipo": "regla",
+    "pregunta": "¿Puedo viajar mostrando el DNI en el celular?",
+    "frase": "documento físico original"
+  },
+  {
+    "id": 5,
+    "tipo": "procedimiento",
+    "pregunta": "¿Cuándo se habilita el web check-in?",
+    "frase": "a partir de las 24 horas y hasta 3 horas antes del viaje"
+  },
+  {
+    "id": 6,
+    "tipo": "dato puntual",
+    "pregunta": "¿Cuántos pasajeros y vehículos lleva el China Zorrilla?",
+    "frase": "2.100 pasajeros y 225 vehículos"
+  }
+]
