@@ -1,4 +1,0 @@
-estrategia,aciertos,total,n_chunks,chars_prom,ms_prom
-fijo,5,6,251,1499,27.1
-recursivo,6,6,254,1328,29.4
-parent-document,5,6,507,4383,30.8
